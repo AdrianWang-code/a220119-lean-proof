@@ -1,5 +1,7 @@
 # OEIS A220119：两个命题的纸笔证明与 Lean 验证
 
+简体中文 · [English](README.en.md)
+
 这个仓库整理了 Frédéric Chapoton 在 [OEIS A220119](https://oeis.org/A220119) 提出的两个命题。两条命题都已有公开证明。这里记录的是可以逐步阅读、用 Lean 复核的解法，不主张首证或优先权。
 
 | 命题 | 纸笔证明 | Lean 源码与复现 |
