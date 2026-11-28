@@ -1,0 +1,5 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+ℹ [3057/3057] Built Mathlib.A220119 (5.9s)
+info: Mathlib/A220119.lean:396:0: 'A220119.conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3057 jobs).
+73ee1f81a4d757374b502988a8e8ab522ab1dee21cd8f5f48c77456bbae50395  Mathlib/A220119.lean

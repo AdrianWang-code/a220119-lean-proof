@@ -1,0 +1,50 @@
+$ lean --version
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+exit 0
+
+$ lake --version
+Lake version 5.0.0-src+d8204c9 (Lean version 4.26.0)
+exit 0
+
+$ git -C .lake/packages/mathlib describe --tags --exact-match HEAD
+v4.26.0
+exit 0
+
+$ git -C .lake/packages/mathlib rev-parse HEAD
+2df2f0150c275ad53cb3c90f7c98ec15a56a1a67
+exit 0
+
+$ lake build
+ℹ [1348/1349] Built A220119Second (10s)
+info: A220119Second.lean:503:0: 'A220119Second.denominator_mul_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A220119Second.lean:504:0: 'A220119Second.row_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A220119Second.lean:505:0: 'A220119Second.extract_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A220119Second.lean:506:0: 'A220119Second.constantTerm_eq_A220119' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A220119Second.lean:507:0: 'A220119Second.chapoton' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1349 jobs).
+exit 0
+
+$ lake env lean A220119Second.lean
+'A220119Second.denominator_mul_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A220119Second.row_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A220119Second.extract_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A220119Second.constantTerm_eq_A220119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A220119Second.chapoton' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lake env lean Audit.lean
+'A220119Audit.original_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ python3 check.py
+0 1
+1 12
+2 804
+3 88680
+4 12386340
+5 1985320512
+6 348219006744
+7 65085592725648
+8 12753825281316900
+Passed: 5-variable expansion n=0..8, binomial rows n=0..80, rational 4F3 n=0..20.
+exit 0
